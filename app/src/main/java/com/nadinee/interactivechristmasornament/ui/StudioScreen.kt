@@ -181,11 +181,13 @@ fun StudioScreen(
                 }
 
                 if (showCollectionButton) {
-                    IconButton(
-                        onClick = onNavigateToCollection,
-                        modifier = Modifier.testTag("my_ornaments_button")
-                    ) {
-                        Box(contentAlignment = Alignment.Center) {
+                    Box(modifier = Modifier.size(48.dp)) {
+                        IconButton(
+                            onClick = onNavigateToCollection,
+                            modifier = Modifier
+                                .align(Alignment.Center)
+                                .testTag("my_ornaments_button")
+                        ) {
                             Box(
                                 modifier = Modifier
                                     .size(40.dp)
@@ -205,24 +207,33 @@ fun StudioScreen(
                                     modifier = Modifier.size(18.dp)
                                 )
                             }
-                            if (uiState.savedOrnaments.isNotEmpty()) {
-                                Box(
-                                    modifier = Modifier
-                                        .align(Alignment.TopEnd)
-                                        .offset(x = 3.dp, y = (-3).dp)
-                                        .heightIn(min = 18.dp)
-                                        .widthIn(min = 18.dp)
-                                        .clip(CircleShape)
-                                        .background(MaterialTheme.colorScheme.tertiary)
-                                        .padding(horizontal = 4.dp),
-                                    contentAlignment = Alignment.Center
-                                ) {
-                                    Text(
-                                        text = uiState.savedOrnaments.size.toString(),
-                                        style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp),
-                                        color = MaterialTheme.colorScheme.onTertiary
+                        }
+                        if (uiState.savedOrnaments.isNotEmpty()) {
+                            Box(
+                                modifier = Modifier
+                                    .align(Alignment.TopEnd)
+                                    .heightIn(min = 19.dp)
+                                    .widthIn(min = 19.dp)
+                                    .clip(CircleShape)
+                                    .background(MaterialTheme.colorScheme.tertiary)
+                                    .border(
+                                        width = 1.5.dp,
+                                        color = MaterialTheme.colorScheme.background,
+                                        shape = CircleShape
                                     )
-                                }
+                                    .padding(horizontal = 4.dp),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(
+                                    text = uiState.savedOrnaments.size.toString(),
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        fontSize = 10.sp,
+                                        lineHeight = 11.sp
+                                    ),
+                                    color = MaterialTheme.colorScheme.onTertiary,
+                                    maxLines = 1,
+                                    softWrap = false
+                                )
                             }
                         }
                     }
