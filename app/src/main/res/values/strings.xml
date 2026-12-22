@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Ornament Studio</string>
+    <string name="studio_eyebrow">Day 22 / 30</string>
+    <string name="studio_title">Christmas Ornament Studio</string>
+    <string name="my_ornaments_title">My Ornaments</string>
+    <string name="saved_count_format">%1$d saved</string>
+    <string name="action_randomize">Random</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_save">Save</string>
+    <string name="action_new">New</string>
+    <string name="action_open">Open</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_open_studio">Open Studio</string>
+    <string name="action_close">Close</string>
+
+    <string name="interaction_hint">Drag to spin · Tap for glow</string>
+    <string name="save_toast">Saved to My Ornaments</string>
+    <string name="deleted_snackbar">Removed \"%1$s\"</string>
+    <string name="reset_toast">Restored classic emerald bauble</string>
+
+    <string name="save_dialog_title">Save Ornament</string>
+    <string name="save_dialog_subtitle">Name your creation to keep it in your holiday collection.</string>
+    <string name="save_dialog_label">Ornament name</string>
+    <string name="save_dialog_placeholder">e.g. Emerald Snowflake</string>
+
+    <string name="tab_shape">Shape</string>
+    <string name="tab_color">Color</string>
+    <string name="tab_finish">Finish</string>
+    <string name="tab_pattern">Pattern</string>
+    <string name="tab_decor">Decor</string>
+    <string name="section_shape">Shape</string>
+    <string name="section_color">Color</string>
+    <string name="section_finish">Finish</string>
+    <string name="section_pattern">Pattern</string>
+    <string name="section_decoration">Decoration</string>
+    <string name="section_presets">Signature Collections</string>
+    <string name="action_surprise_me">Surprise</string>
+    <string name="presets_toggle_label">Presets</string>
+
+    <string name="shape_sphere">Sphere</string>
+    <string name="shape_teardrop">Teardrop</string>
+    <string name="shape_bell">Bell</string>
+
+    <string name="color_red">Red</string>
+    <string name="color_green">Green</string>
+    <string name="color_gold">Gold</string>
+    <string name="color_silver">Silver</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_white">White</string>
+
+    <string name="finish_glossy">Glossy</string>
+    <string name="finish_matte">Matte</string>
+    <string name="finish_frosted">Frosted</string>
+    <string name="finish_glitter">Glitter</string>
+
+    <string name="pattern_snowflake">Snowflake</string>
+    <string name="pattern_stars">Stars</string>
+    <string name="pattern_swirls">Swirls</string>
+    <string name="pattern_stripes">Stripes</string>
+    <string name="pattern_none">None</string>
+
+    <string name="decor_minimal">Minimal</string>
+    <string name="decor_classic">Classic</string>
+    <string name="decor_luxury">Luxury</string>
+
+    <string name="empty_title">No Saved Ornaments</string>
+    <string name="empty_subtitle">Craft a bauble in the studio and tap Save to keep it in your holiday collection.</string>
+
+    <string name="cd_my_ornaments">Open My Ornaments collection</string>
+    <string name="cd_back_to_studio">Back to Studio</string>
+    <string name="cd_ornament_canvas">Interactive Christmas ornament. Drag horizontally to spin, tap for golden glow and sparkles.</string>
+    <string name="cd_ornament_thumbnail">Preview of %1$s ornament</string>
+    <string name="cd_color_swatch">Select %1$s color</string>
+    <string name="cd_toggle_snow">Toggle falling snow</string>
+    <string name="cd_open_presets">Open signature holiday presets</string>
+    <string name="cd_shape_option">Select %1$s shape</string>
+    <string name="cd_studio_preview_summary">%1$s · %2$s · %3$s</string>
+    <string name="preset_meta_format">%1$s · %2$s</string>
+    <string name="collection_meta_format">%1$s · %2$s</string>
+    <string name="collection_spec_format">%1$s · %2$s · %3$s</string>
+</resources>

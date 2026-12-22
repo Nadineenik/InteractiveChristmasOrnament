@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="workshop_background">#041610</color>
+    <color name="workshop_surface">#061B14</color>
+    <color name="gold_accent">#D4AF37</color>
+    <color name="cream_ink">#F5EDE0</color>
+    <color name="icon_background">#072214</color>
+</resources>
