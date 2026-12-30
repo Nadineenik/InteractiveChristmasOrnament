@@ -2,9 +2,19 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
+![Баннер Christmas Ornament Studio](docs/screenshots/banner.png)
+
 Интерактивное Android-приложение для создания, вращения, подсветки и сохранения цифровых ёлочных игрушек. Сделано на Kotlin, Jetpack Compose, кастомном 2.5D-рендере на `Canvas` и Room в рамках **Day 22 / 30** челленджа Christmas Coding Challenge.
 
 **Пакет:** `com.nadinee.interactivechristmasornament`
+
+---
+
+## Скриншоты
+
+| Студия | Мои игрушки |
+| :---: | :---: |
+| <img src="docs/screenshots/studio.png" alt="Экран Christmas Ornament Studio" width="280" /> | <img src="docs/screenshots/my-ornaments.png" alt="Экран My Ornaments" width="280" /> |
 
 ---
 
@@ -89,9 +99,9 @@ app/src/main/
 - **Асинхронность:** Kotlin Coroutines и `Flow` / `StateFlow`
 - **Иконки:** Material Icons Extended
 - **Шрифты** (встроены локально в `res/font/`):
-    - Заголовки: *Playfair Display*
-    - Текст и подписи: *Raleway*
-    - Метаданные и счётчики: *Red Hat Mono*
+  - Заголовки: *Playfair Display*
+  - Текст и подписи: *Raleway*
+  - Метаданные и счётчики: *Red Hat Mono*
 - **Цвета:** глубокий изумрудный фон (`#041610`), хвойные поверхности (`#0D2B20` / `#14372A`), тёплое золото (`#D4AF37` / `#E9C349`) и кремовый текст (`#F5EDE0`)
 
 ---

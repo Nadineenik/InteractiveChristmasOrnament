@@ -2,9 +2,19 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
+![Christmas Ornament Studio Banner](docs/screenshots/banner.png)
+
 An interactive Android app for designing, spinning, glowing, and saving custom digital Christmas ornaments. Built with Kotlin, Jetpack Compose, custom 2.5D `Canvas` graphics, and Room persistence for **Day 22 / 30** of the Christmas Coding Challenge.
 
 **Package:** `com.nadinee.interactivechristmasornament`
+
+---
+
+## Screenshots
+
+| Studio | My Ornaments |
+| :---: | :---: |
+| <img src="docs/screenshots/studio.png" alt="Christmas Ornament Studio screen" width="280" /> | <img src="docs/screenshots/my-ornaments.png" alt="My Ornaments collection screen" width="280" /> |
 
 ---
 
@@ -89,9 +99,9 @@ app/src/main/
 - **Concurrency:** Kotlin Coroutines & `Flow` / `StateFlow`
 - **Icons:** Material Icons Extended
 - **Typography** (bundled locally in `res/font/`):
-    - Display & Headlines: *Playfair Display*
-    - Body & Labels: *Raleway*
-    - Metadata & Counters: *Red Hat Mono*
+  - Display & Headlines: *Playfair Display*
+  - Body & Labels: *Raleway*
+  - Metadata & Counters: *Red Hat Mono*
 - **Palette:** Deep emerald background (`#041610`), elevated pine surfaces (`#0D2B20` / `#14372A`), warm gold accents (`#D4AF37` / `#E9C349`), and cream ink (`#F5EDE0`)
 
 ---
